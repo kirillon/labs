@@ -8,3 +8,9 @@ yolov8n.pt
 dataset_2class/
 chest_xray/
 .ipynb_checkpoints/
+
+# Промежуточные изображения (итоговые фото — в labN/images/, загружаются через API)
+lab*/*.jpg
+lab*/*.jpeg
+lab*/*.png
+

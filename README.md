@@ -32,8 +32,11 @@
 ## Запуск
 
 ```bash
-pip install numpy matplotlib opencv-python scikit-image scikit-learn SimpleITK PyWavelets seaborn tensorflow ultralytics jupyter
+pip install numpy matplotlib opencv-contrib-python scikit-image scikit-learn SimpleITK PyWavelets seaborn tensorflow ultralytics jupyter
 jupyter notebook
 ```
 
-ЛР 15–16 используют TensorFlow (CPU достаточно); для ЛР 15 (задание 15) требуется пакет `ultralytics` (YOLOv8, веса загружаются автоматически).
+Примечания:
+- ЛР 14 (задание 5, трекер CSRT) требует `opencv-contrib-python` (в базовом `opencv-python` legacy-трекеры CSRT/KCF/MOSSE отсутствуют).
+- ЛР 15–16 используют TensorFlow (достаточно CPU); для ЛР 15 (задание 15) нужен пакет `ultralytics` (YOLOv8, веса загружаются автоматически при первом запуске).
+- ЛР 10 и ЛР 12 используют `SimpleITK`; для вейвлет-анализа в ЛР 11 нужен `PyWavelets`.
