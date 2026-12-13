@@ -1,0 +1,10 @@
+# Файлы, генерируемые ноутбуками при выполнении
+*.nii.gz
+*.nii
+*.mp4
+*.avi
+__pycache__/
+yolov8n.pt
+dataset_2class/
+chest_xray/
+.ipynb_checkpoints/
